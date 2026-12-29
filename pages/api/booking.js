@@ -26,7 +26,10 @@ const tries = new Map()      // address -> times
 // back: treating every visitor as one address would lock them all out.
 function addressOf(req) {
   const ip = req.headers['x-real-ip'] || String(req.headers['x-forwarded-for'] || '').split(',').pop().trim()
-  return ip && ip !== '127.0.0.1' && ip !== '::1' ? String(ip) : null
+  // Next fills x-forwarded-for with the caller it sees, which behind nginx is
+  // this machine, sometimes written the IPv6 way (::ffff:127.0.0.1).
+  const plain = String(ip || '').replace(/^::ffff:/i, '')
+  return plain && plain !== '127.0.0.1' && plain !== '::1' ? plain : null
 }
 
 function tooMany(ip) {
