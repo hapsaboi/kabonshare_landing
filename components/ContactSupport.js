@@ -1,4 +1,5 @@
 'use client'
+import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { HiOutlineBookOpen, HiOutlineMail, HiOutlineChatAlt2 } from 'react-icons/hi'
 import { FiArrowRight } from 'react-icons/fi'
@@ -118,13 +119,13 @@ export default function ContactSupport() {
           <p className="text-lg mb-6 text-white/85 max-w-xl mx-auto">
             Talk to our team about custom integrations and enterprise implementations.
           </p>
-          <a
-            href={`mailto:${siteConfig.contact.info}`}
+          <Link
+            href="/book-a-demo/"
             className="inline-flex items-center gap-2 bg-white text-indigo-600 px-7 py-3.5 rounded-xl font-semibold hover:bg-gray-50 hover:-translate-y-0.5 transition-all duration-300 shadow-lg"
           >
-            Contact Us
+            Book a demo
             <span className="text-lg">→</span>
-          </a>
+          </Link>
         </motion.div>
       </div>
     </section>

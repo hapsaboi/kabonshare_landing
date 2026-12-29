@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Link from 'next/link'
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { FiCheck, FiLoader } from 'react-icons/fi'
@@ -88,6 +89,10 @@ export default function Enterprise() {
               <p className="text-xs text-subtle mt-6 leading-relaxed">
                 Everything is negotiable — these are the things people usually ask for,
                 not a fixed package.
+              </p>
+              <p className="text-sm text-muted mt-6">
+                Rather talk it through?{' '}
+                <Link href="/book-a-demo/" className="font-semibold text-primary hover:underline underline-offset-2">Book a demo</Link>
               </p>
             </motion.div>
 

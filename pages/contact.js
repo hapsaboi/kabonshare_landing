@@ -1,4 +1,5 @@
 import Head from 'next/head'
+import Link from 'next/link'
 import { motion } from 'framer-motion'
 import {
   HiOutlineMail, HiOutlineLocationMarker, HiOutlineClock,
@@ -118,6 +119,16 @@ export default function Contact() {
             >
               Questions, feedback, or a partnership in mind? Pick a channel — a real person is on the other end.
             </motion.p>
+
+            <motion.div custom={3} variants={rise} initial="hidden" animate="visible" className="mt-8">
+              <Link
+                href="/book-a-demo/"
+                className="group inline-flex items-center gap-2 bg-primary text-white px-7 py-3.5 rounded-xl font-bold text-sm hover:-translate-y-0.5 transition-transform duration-300"
+              >
+                Book a demo
+                <FaArrowRight className="text-xs transition-transform duration-300 group-hover:translate-x-1" />
+              </Link>
+            </motion.div>
           </div>
         </section>
 

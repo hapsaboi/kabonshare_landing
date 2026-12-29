@@ -34,6 +34,15 @@ export const siteConfig = {
   },
   
   dashboard: 'https://dashboard.kabonshare.com',
+
+  // The demo booking page in our own NexOps organisation (Kabon Share).
+  // Hours, length, questions and who takes the calls are edited there, under
+  // CRM > Pipeline & forms > Booking pages; this site only draws it.
+  booking: {
+    api: process.env.BOOKING_API_URL || 'https://api.nexops-core.com/api/public/bookings',
+    site: 'kabonshare.nexops-core.com',
+    page: 'book-a-demo',
+  },
   
   api: {
     baseUrl: process.env.NEXT_PUBLIC_API_URL || 'https://api.kabonshare.com',

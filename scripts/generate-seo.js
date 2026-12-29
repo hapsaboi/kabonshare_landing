@@ -49,6 +49,7 @@ const STATIC_PAGES = [
   '/case-studies/',
   ...USE_CASE_SLUGS.map((s) => `/case-studies/${s}/`),
   '/contact/',
+  '/book-a-demo/',
   '/get-our-apps/',
   '/privacy/',
   '/terms/',
