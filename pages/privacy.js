@@ -2,7 +2,7 @@
 import Head from 'next/head'
 import LegalPage from '../components/LegalPage'
 
-const LAST_UPDATED = 'July 12, 2026'
+const LAST_UPDATED = 'December 30, 2026'
 
 const sections = [
   {
@@ -90,6 +90,8 @@ const sections = [
       {
         items: [
           '<strong>YouTube:</strong> KabonShare uses YouTube API Services. By connecting a YouTube account you agree to the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>, and Google\'s handling of your data is described in the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. You can revoke KabonShare\'s access to your YouTube data at any time via <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">Google security settings</a>',
+          '<strong>YouTube Data We Use:</strong> Your channel name and picture, your videos and playlists, their statistics, live streams you run through KabonShare, and comments on your videos where the inbox is available on your plan. We use it only to provide the features you use, and we do not sell it or use it for advertising',
+          '<strong>Deleting YouTube Data:</strong> Within 7 days after you disconnect a YouTube channel, we cancel our access with Google, and delete the saved sign-in and the data we stored from that channel. You can also ask us to delete it by emailing <a href="mailto:support@kabonshare.com">support@kabonshare.com</a>',
           '<strong>Google APIs:</strong> Our use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements',
           '<strong>Other Platforms:</strong> Data from Meta (Instagram, Facebook, Threads), TikTok, Twitter/X, LinkedIn, Bluesky, and Pinterest is accessed only to provide the publishing and analytics features you use, in accordance with each platform\'s developer policies',
           '<strong>Media Integrations:</strong> Google Drive, Dropbox, and Canva integrations only access the specific files you select — we never browse or scan your storage',
@@ -152,7 +154,8 @@ const sections = [
         items: [
           '<strong>Active Accounts:</strong> Data retained as long as your account is active',
           '<strong>Deleted Accounts:</strong> Most data deleted within 30 days; some logs retained for 90 days for security',
-          '<strong>Backups:</strong> Backup data may persist for up to 180 days',
+          '<strong>YouTube Data:</strong> Deleted within 7 days after you disconnect the channel, remove KabonShare\'s access in your Google account, or ask us to delete it',
+          '<strong>Backups:</strong> Encrypted backup copies are deleted automatically within 60 days',
           '<strong>Legal Obligations:</strong> Some data may be retained longer to comply with legal requirements'
         ]
       }
