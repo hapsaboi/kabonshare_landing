@@ -43,6 +43,14 @@ export const siteConfig = {
     site: 'kabonshare.nexops-core.com',
     page: 'book-a-demo',
   },
+
+  // Our jobs, from the same organisation. Written, approved, opened and closed
+  // there, under Recruitment; this site only draws them. Public, because a
+  // candidate's browser sends the application (and the CV) straight there.
+  careers: {
+    api: process.env.NEXT_PUBLIC_CAREERS_API_URL || 'https://api.nexops-core.com/api/public/careers',
+    site: process.env.NEXT_PUBLIC_CAREERS_SITE || 'kabonshare.nexops-core.com',
+  },
   
   api: {
     baseUrl: process.env.NEXT_PUBLIC_API_URL || 'https://api.kabonshare.com',

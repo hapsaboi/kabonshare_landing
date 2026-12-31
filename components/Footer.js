@@ -22,6 +22,7 @@ const footerLinks = {
   ],
   company: [
     { label: 'About Us', href: '/about' },
+    { label: 'Careers', href: '/careers' },
     { label: 'Book a Demo', href: '/book-a-demo' },
     { label: 'Contact Us', href: '/contact' },
     { label: 'Terms of Service', href: '/terms' },
