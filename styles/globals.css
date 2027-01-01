@@ -329,3 +329,10 @@ ul.custom-list {
 .duration-400 {
   transition-duration: 400ms;
 }
+
+/* A browser's own controls (the date picker's icon) follow our theme. */
+.field-scheme { color-scheme: light; }
+:root[data-theme="dark"] .field-scheme { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) .field-scheme { color-scheme: dark; }
+}
